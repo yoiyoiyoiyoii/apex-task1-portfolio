@@ -59,3 +59,21 @@ button{
     border:none;
     cursor:pointer;
 }
+#about{
+    padding:60px 20px;
+    text-align:center;
+}
+
+#about h2{
+    margin-bottom:20px;
+}
+
+#about article{
+    max-width:800px;
+    margin:auto;
+}
+
+#about p{
+    margin-bottom:15px;
+    line-height:1.6;
+}
